@@ -1,0 +1,14 @@
+# Bibliothèques fondamentales pour le calcul numérique
+numpy>=1.20.0
+pandas>=1.3.0
+
+# Science des données et évaluation
+scikit-learn>=1.0.0
+scipy>=1.7.0
+
+# Visualisation des données
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Environnement de travail
+jupyter>=1.0.0 
